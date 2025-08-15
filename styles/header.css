@@ -1,0 +1,130 @@
+.header {
+    
+    display: flex;
+    height: 70px;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-top: 10px;
+    background-color: #ffffff;
+    
+
+    border: 1px solid;
+    border-radius: 35px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 100;
+}
+
+.left-section {
+    display: flex;
+    align-items: center;
+    /* padding-left: 30px; */
+    color: #000957;
+    margin-left: 30px;
+}
+
+.starship-logo {
+    height: 40px;
+}
+
+.starship-txt {
+    height: 24px;
+    padding-left: 10px;
+    font-weight: 900;
+    /* font-family: "Caveat", cursive; */
+    font-family: "Roboto", sans-serif;
+}
+
+
+
+
+.middle-section {
+     flex: 1;
+     margin-left: 70px;
+     margin-right: 50px;
+     max-width: 100px;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+}
+    
+
+.about-button ,
+.tokemomics-button,
+.roadmap-button,
+.partners-button {
+    margin-right: 20px;
+    border: none;
+    color:  #000957;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+
+.right-section {
+    max-width: 100px;
+    display: flex;
+    align-items: center;
+    /* padding-right: 50px; */
+    margin-right: 50px;
+    flex-shrink: 0;
+}
+
+.buy-button {
+    flex: 1;
+    display: flex;
+    color: white;
+    background-color: #000957;
+    border: none;
+    height: 40px;
+    border-radius: 20px;
+    font-weight: bold;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 5px;
+}
+
+
+.starship-logo,
+.starship-txt,
+.about-button ,
+.tokemomics-button,
+.roadmap-button,
+.partners-button,
+.buy-button:hover {
+    cursor: pointer;
+}
+
+.about-button:hover  {
+    border: 1px solid;
+    height: 30px;
+    padding: 10px 10px 10px;
+    border-radius: 5px;
+}
+.tokemomics-button:hover {
+    border: 1px solid;
+    height: 30px;
+    padding: 10px 10px 10px;
+    border-radius: 5px;
+}
+.roadmap-button:hover {
+    border: 1px solid;
+    height: 30px;
+    padding: 10px 10px 10px;
+    border-radius: 5px;
+}
+.partners-button:hover {
+    border: 1px solid;
+    height: 30px;
+    padding: 10px 10px 10px;
+    border-radius: 5px;
+}
+.buy-button:hover {
+    background-color: white;
+    color: #000957;
+    border: 2px solid;
+}
+
+

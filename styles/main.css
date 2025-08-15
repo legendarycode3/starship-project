@@ -1,0 +1,653 @@
+body{
+   
+}
+
+
+.starship-grid {
+    display: grid;
+    grid-template-rows:  650px 440px 320px 680px 900px 900px 650px;
+}
+
+
+.home-preview-container {
+    background-color: #000957;
+   
+}
+
+.about-preview-container {
+    background-color: white;
+}
+
+.tokenomize-preview-container {
+    background-color: #000957;
+}
+
+.why-staship-container {
+    background-color: white;
+}
+
+.roadmap-preview-container {
+    background-color: #000957;
+}
+
+.partners-preview-container {
+    background-color:#ffffffe6;
+}
+
+.starship-infos-container {
+    background-color: #000957;
+}
+/* #000957 */
+
+
+                    /* FOR HOME PREVIEW PAGE INFOS Below */ 
+
+.home-info-grid-horizontal-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+}
+
+.left-horizonal-contain  {
+    margin-top: 100px;
+    margin-left: 100px;
+}
+
+/* .left-starship-buttons-container {
+    max-width: 400px;
+} */
+
+.left-starship-icons-container {
+    margin-top: 40px;
+}
+
+.starship-coin-title {
+    color: #ffd700;
+    /* font-family: "Caveat", cursive; */
+    font-family: "Libre Baskerville", serif;
+    font-weight: 700;
+    font-style: normal;
+    font-weight: bolder;
+}
+
+.starship-coin-mission {
+    color: white;
+    margin-top: 30px;
+    font-family: "Roboto", sans-serif;
+    font-weight: bold;
+}
+
+
+.starship-buy-button {
+    padding: 15px 70px;
+    margin-right: 20px;
+    border-radius: 20px;
+    margin-top: 70px;
+    background-color: #ffd700;
+    font-weight: bold;
+
+}
+
+.starship-buy-button:hover {
+    color: #000957;
+    background-color: white;
+}
+
+.starship-chart-button {
+    padding: 15px 70px;
+    border-radius: 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.starship-chart-button:hover {
+    background-color: #ffd700;
+    color: white;
+}
+
+.starship-tg-icon {
+    height: 50px;
+    margin-right: 50px;
+    border: 1px solid;
+    border-style: outset;
+    padding: 10px 10px;
+    border-radius: 15px;
+    cursor: pointer;
+}
+
+.starship-x-icon {
+    height: 50px;
+    border: 1px solid;
+    border-style: outset;
+    padding: 10px 10px;
+    border-radius: 15px;
+    cursor: pointer;
+}
+
+.starship-tg-icon:hover {
+    border: 2px solid;
+}
+.starship-x-icon:hover {
+    border: 2px solid;
+}
+
+
+.right-horizonal-contain {
+    margin-top: 200px;
+    display: flex;
+    align-items: center;
+}
+
+.starship-image-thumbnail {
+    width: 50%;
+}
+
+
+
+                    /* FOR ABOUT PAGE INFOS Below */
+                    
+.about-page-title {
+    font-weight: bold;
+    font-size: 30px;
+}
+.about-page-grid-horizonatal-container {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    column-gap: 5px;
+    align-items: center;
+    justify-self: center;
+    margin-top: 30px;
+}
+/* .about-page-items {
+    top
+} */
+.thumbnail-about-image {
+    width: 70%;
+    border-radius: 50%;
+}
+.about-page-info1,
+.about-page-info2 {
+    max-width: 500px;
+    white-space: normal;
+    font-family: "Roboto", sans-serif;
+    color:  black; 
+    font-size: 13px;
+    /* #acb4c3 */
+}
+
+
+
+                /* FOR TOKENOMICS PAGE INFOS Below */ 
+.tokenomics-page-grid-horizonatal-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    margin-left: 130px;
+    margin-right: 130px;
+    border: 2px white solid;
+    border-radius: 20px;
+}
+
+/* .tokenomics-page-flex-horizontal-table {
+    display: flex;
+    
+} */
+
+/* .column {
+    border: 2px white solid;
+    justify-items: center;
+} */
+ .tokenomics-page-total-supply-container {
+    justify-items: center;
+ }
+ .tokenomics-page-token-network-container {
+    border: 1px white solid;
+    justify-items: center;
+ }
+
+.tokenomics-page-token-name-container {
+    border: 1px white solid;
+    justify-items: center;
+}
+.tokenomics-page-ticker-container  {
+    justify-items: center;
+}
+
+
+.tokenomics-title-txt {
+    color: #ffd700;
+    text-align: center;
+    font-weight: bold;
+    font-size: 35px;
+}
+.tokenomics-page-supply-txt,
+.tokenomics-page-eth-txt,
+.tokenomics-page-starship-txt,
+.tokenomics-page-sship-txt {
+    color: #ffd700;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.tokenomics-page-totalsupply-title,
+.tokenomics-page-network-title,
+.tokenomics-page-starship-tokenname-title,
+.tokenomics-page-ticker-title {
+    color: white;
+    font-size: 18px;
+}
+
+
+
+
+/* FOR WHY STARSHIP DETAILS PAGE INFOS Below */
+.why-starship-title-text {
+    text-align: center;
+    font-weight: bolder;
+    font-size: 50px;
+    font-family: "Roboto", sans-serif ;
+}
+
+.starship-why-details-grid-horizontal-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    margin-left: 100px;
+    font-family: "Roboto", sans-serif;
+}
+
+.left-starship-dollar-container {
+    display: flex;
+    flex-direction: row;
+    column-gap: 20px;
+    margin-bottom: 20px;
+}
+
+.left-starship-pump-container {
+    display: flex;
+    flex-direction: row;
+    column-gap: 20px;
+}
+
+.left-starship-group-container {
+    display: flex;
+    flex-direction: row;
+    column-gap: 20px;
+}
+
+
+.starship-why-image {
+    width: 70%;
+}
+
+
+
+
+
+/* FOR STARSHIP "ROADMAP" DETAILS PAGE INFOS Below */
+.roadmap-text {
+    color: #ffd700;
+    text-align: center;
+    font-size: 35px;
+    font-family: "Roboto", sans-serif;
+}
+
+.roadmap-grid-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    column-gap: 15px;
+    row-gap: 15px;
+    justify-self: center;
+    justify-content: center;
+    /* height: 50%; */
+    font-family: "Roboto", sans-serif;
+}
+
+.roadmap-first-container {
+    color: rgb(82, 74, 74);
+    font-family: "Roboto", sans-serif;
+    background-color: white;
+    border-radius: 30px;
+}
+
+.roadmap-first-container:hover {
+    box-shadow: 10px 5px 5px rgb(239, 239, 10);
+}
+
+.roadmap-second-container {
+    color: rgb(82, 74, 74);
+    font-family: "Roboto", sans-serif;
+    background-color: white;
+    border-radius: 30px;
+}
+
+.roadmap-second-container:hover {
+    box-shadow: 10px 5px 5px rgb(239, 239, 10);
+}
+
+
+.roadmap-third-container {
+    color: rgb(82, 74, 74);
+    font-family: "Roboto", sans-serif;
+    background-color: white;
+    border-radius: 30px;
+}
+
+.roadmap-third-container:hover {
+    box-shadow: 10px 5px 5px rgb(239, 239, 10);
+}
+
+.circle-image-icon-first-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+/* .circle-image-icon-first-container img {
+    width: 100px;
+} */
+.circle-image-icon {
+    
+    width: 200px;
+} 
+
+ul {
+    line-height: 30px;
+    font-family: "Roboto", sans-serif;
+    font-weight: 500 ;
+}
+
+
+
+
+/* FOR STARSHIP "PARTNERSHIP" DETAILS PAGE INFOS Below */
+.partners-header-text {
+    text-align: center;
+    font-size: 50px;
+    font-family: "Roboto", sans-serif;
+    margin-top: 100px;
+}
+
+.partners-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    column-gap: 15px;
+    row-gap: 25px;
+    margin-top: 50px ;
+    margin-left: 150px;
+    margin-right: 150px;
+}
+
+.partners-grid-container {
+    background-color: white;
+    border-radius: 30px;
+}
+
+.partners-grid-container:hover {
+    border: 3px solid #000957;
+}
+
+.img-view-thumbnail {
+    width: 100%;
+}
+
+/* .img-view-container {
+    display: flex;
+    justify-content: center;
+} */
+
+
+
+
+/* FOR STARSHIP "DETAILS INFO" DETAILS PAGE INFOS Below */
+
+.starship-infos-container {
+    font-family: "Roboto", sans-serif;
+}
+.starship-infos-imag{
+    height: 200px;
+    border-radius: 100px;
+}
+
+.starship-infos-horizontal-header {
+    display: flex;
+    flex-direction: row;
+    justify-self: center;
+    margin-top: 50px;
+}
+.starship-infos-horizontal-header h3 {
+    color: #ffd700;
+    margin-top: 50px;
+    font-weight: bold;
+    font-size: 30px;
+}
+
+.starship-infos-detail {
+    text-align: center;
+    color: white;
+}
+
+.starship-resource-detail{
+    color: #ffd700;
+    text-align: center;
+    margin-top: 50px;
+    font-weight: bold;
+}
+
+.starship-button-horizontal-container {
+    display: flex;
+    flex-direction: row;
+    justify-self: center;
+}
+
+.starship-chart-but {
+    padding: 15px 20px;
+    border: 1px white solid ;
+    background-color: #000957;
+    color: white;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.starship-chart-but:hover {
+    background-color: white;
+    color: #000957;
+    cursor: pointer;
+}
+
+.starship-contract-but:hover {
+    background-color: white;
+    color: #000957;
+    cursor: pointer;
+}
+
+.starship-contract-but {
+    padding: 15px 20px;
+    border: 1px white solid ;
+    background-color: #000957;
+    color: white;
+    border-radius: 10px;
+    font-weight: bold;
+    margin-left: 10px;
+}
+
+.starship-icon-horizontal-container {
+    display: flex;
+    flex-direction: row;
+    justify-self: center;
+    justify-items: center;
+    margin-top: 70px;
+}
+
+.starship-tg-icon {
+    border: none;
+}
+.starship-x-icon {
+    border: none;
+}
+
+.starship-text-horizontal-container {
+    display: flex;
+    flex-direction: row;
+    color: white;
+    justify-self: center;
+}
+
+.starship-tg-text {
+    margin-right: 60px;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+
+/* FOR MOBILE DEVICE (Portrait Screen) */
+@media (max-width: 480px) {
+    .home-info-grid-horizontal-container {
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+    /* .left-starship-icons-container {
+        display: flex;
+        flex-direction: column;
+    }
+    .starship-tg-icon {
+        display: block;
+    } */
+
+    .about-button,
+    .tokemomics-button,
+    .roadmap-button, 
+    .partners-button {
+       opacity: 0;
+    }
+  
+    /* .roadmap-grid-container {
+        display: grid; 
+        grid-template-columns: 1fr 1fr;
+    } */
+
+    /* .starship-why-details-grid-horizontal-container{
+        margin-left: 0;
+        margin-right: 15px;
+    } */
+    .why-starship-title-text {
+        text-align: center;
+    }
+
+    .starship-infos-detail {
+        
+    }
+}
+
+
+
+
+@media (max-width: 500px) {
+    .left-starship-dollar-content-container {
+        max-width: 280px;
+    }
+    .left-starship-pump-content-container {
+        max-width: 280px;
+    }
+    .left-starship-group-content-container {
+        max-width: 285px;
+    }
+}
+
+
+/* FOR MOBILE DEVICE (Landscape Screen) */
+/* [@media (max-width: 768px) {
+    .starship-grid {
+        grid-template-columns: 1fr;
+    }
+} */
+
+/* ("PORTRAIT" SCREEN) SCREEN MOBILE DEVICE */
+ /* @media only screen 
+ and (min-device-width: 320px)
+ and (max-device-width: 480px)
+ and (-webkit-min-device-pixel-ratio: 3)
+ and (orientation: portrait) {
+    
+}  */
+/* ("LANDSCAPE" SCREEN)  MOBILE DEVICE */
+/* @media only screen 
+and (min-device-width: 320px)
+and (max-device-width: 768px)
+and (-webkit-min-device-pixel-ratio: 3)
+and (orientation: landscape) {
+   
+}  */
+
+
+
+
+
+/* FOR TABLET DEVICE (Portrait Screen) */
+@media (min-width: 481px) and (max-width: 834px) {
+    .about-button,
+    .tokemomics-button,
+    .roadmap-button, 
+    .partners-button {
+       opacity: 0;
+    }
+
+    /* .roadmap-grid-container {
+        display: grid; 
+        grid-template-columns: 1fr 1fr;
+        margin-left: 20px;
+        margin-right: 40px;
+    } */
+}
+
+
+
+@media (max-width: 1000px) {   
+    .starship-why-details-grid-horizontal-container {
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+
+    /* .partners-header-text {
+        margin-top: 0;
+    } */
+    .partners-grid {
+        display: grid;
+        grid-template-columns:  1fr; 
+    }
+    .img-view-thumbnail {
+        width: 30%;
+    }
+
+    .roadmap-grid-container {
+        display: grid; 
+        grid-template-columns: 1fr 1fr;
+        margin-left: 20px;
+        margin-right: 60px;
+    }
+
+    .img-view-container {
+        display: flex;
+        justify-content: center;
+    }
+}
+/* ("PORTRAIT" SCREEN) SCREEN TABLET DEVICE */
+ /* @media only screen 
+    and (min-device-width: 834px)
+    and (max-device-width: 834px)
+    and (orientation: portrait)
+    and (-webkit-min-device-pixel-ratio: 2) {
+
+}
+
+/* ("LANDSCAPE" SCREEN)  TABLET DEVICE */
+/* @media only screen 
+    and (min-device-width: 1024px)
+    and (max-device-width: 1024px)
+    and (orientation: landscape)
+    and (-webkit-min-device-pixel-ratio: 2)
+ {
+   
+}  */
