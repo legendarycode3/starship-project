@@ -156,13 +156,12 @@ body{
     column-gap: 5px;
     align-items: center;
     justify-self: center;
-    margin-top: 30px;
+    
 }
-/* .about-page-items {
-    top
-} */
+
+
 .thumbnail-about-image {
-    width: 70%;
+    width: 60%;
     border-radius: 50%;
 }
 .about-page-info1,
@@ -293,7 +292,7 @@ body{
 
 .roadmap-grid-container {
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-columns: 1fr 1fr ;
     column-gap: 15px;
     row-gap: 15px;
     justify-self: center;
@@ -324,7 +323,7 @@ body{
     box-shadow: 10px 5px 5px rgb(239, 239, 10);
 }
 
-
+/* 
 .roadmap-third-container {
     color: rgb(82, 74, 74);
     font-family: "Roboto", sans-serif;
@@ -334,7 +333,7 @@ body{
 
 .roadmap-third-container:hover {
     box-shadow: 10px 5px 5px rgb(239, 239, 10);
-}
+} */
 
 .circle-image-icon-first-container {
     display: flex;
@@ -380,6 +379,7 @@ ul {
 .partners-grid-container {
     background-color: white;
     border-radius: 30px;
+    text-align: center;
 }
 
 .partners-grid-container:hover {
@@ -523,15 +523,7 @@ a {
        opacity: 0;
     }
   
-    /* .roadmap-grid-container {
-        display: grid; 
-        grid-template-columns: 1fr 1fr;
-    } */
-
-    /* .starship-why-details-grid-horizontal-container{
-        margin-left: 0;
-        margin-right: 15px;
-    } */
+ 
     .why-starship-title-text {
         text-align: center;
     }
@@ -539,47 +531,16 @@ a {
     .starship-infos-detail {
         
     }
-}
 
+    .roadmap-grid-container {
+        display: grid; 
+        grid-template-columns: 1fr 1fr;
+        margin-left: 20px;
+        margin-right: 60px;
 
-
-
-@media (max-width: 500px) {
-    .left-starship-dollar-content-container {
-        max-width: 280px;
     }
-    .left-starship-pump-content-container {
-        max-width: 280px;
-    }
-    .left-starship-group-content-container {
-        max-width: 285px;
-    }
-}
-
-
-/* FOR MOBILE DEVICE (Landscape Screen) */
-/* [@media (max-width: 768px) {
-    .starship-grid {
-        grid-template-columns: 1fr;
-    }
-} */
-
-/* ("PORTRAIT" SCREEN) SCREEN MOBILE DEVICE */
- /* @media only screen 
- and (min-device-width: 320px)
- and (max-device-width: 480px)
- and (-webkit-min-device-pixel-ratio: 3)
- and (orientation: portrait) {
-    
-}  */
-/* ("LANDSCAPE" SCREEN)  MOBILE DEVICE */
-/* @media only screen 
-and (min-device-width: 320px)
-and (max-device-width: 768px)
-and (-webkit-min-device-pixel-ratio: 3)
-and (orientation: landscape) {
    
-}  */
+}
 
 
 
@@ -605,10 +566,10 @@ and (orientation: landscape) {
 
 
 @media (max-width: 1000px) {   
-    .starship-why-details-grid-horizontal-container {
+    /* .starship-why-details-grid-horizontal-container {
         display: grid;
         grid-template-columns: 1fr;
-    }
+    } */
 
     /* .partners-header-text {
         margin-top: 0;
@@ -626,6 +587,7 @@ and (orientation: landscape) {
         grid-template-columns: 1fr 1fr;
         margin-left: 20px;
         margin-right: 60px;
+
     }
 
     .img-view-container {
@@ -633,6 +595,10 @@ and (orientation: landscape) {
         justify-content: center;
     }
 }
+
+
+
+
 /* ("PORTRAIT" SCREEN) SCREEN TABLET DEVICE */
  /* @media only screen 
     and (min-device-width: 834px)
